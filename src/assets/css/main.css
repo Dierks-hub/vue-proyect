@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+
+@import 'tailwindcss';
+/* @import 'tailwindcss-primeui'; */
+
+@import 'primeicons/primeicons.css';
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@theme {
+  --font-geist: 'Geist', sans-serif;
+
+  /* PRIMARY */
+  --color-u-primary-50: #f2f8fb;
+  --color-u-primary-100: #c3dcec;
+  --color-u-primary-200: #93c0dc;
+  --color-u-primary-300: #63a4cd;
+  --color-u-primary-400: #3488bd;
+  --color-u-primary-500: #046cae;
+  --color-u-primary-600: #035c94;
+  --color-u-primary-700: #034c7a;
+  --color-u-primary-800: #023b60;
+  --color-u-primary-900: #022b46;
+  --color-u-primary-950: #011b2c;
+
+  /* SECONDARY */
+  --color-u-secondary-50: #f6f6f7;
+  --color-u-secondary-100: #d2d5db;
+  --color-u-secondary-200: #afb5be;
+  --color-u-secondary-300: #8b94a1;
+  --color-u-secondary-400: #687384;
+  --color-u-secondary-500: #445267;
+  --color-u-secondary-600: #3a4658;
+  --color-u-secondary-700: #303948;
+  --color-u-secondary-800: #252d39;
+  --color-u-secondary-900: #1b2129;
+  --color-u-secondary-950: #11151a;
+
+  /* SUCCESS */
+  --color-u-success-50: #f3fbfc;
+  --color-u-success-100: #c5ecf0;
+  --color-u-success-200: #98dce4;
+  --color-u-success-300: #6acdd8;
+  --color-u-success-400: #3dbdcc;
+  --color-u-success-500: #0faec0;
+  --color-u-success-600: #0d94a3;
+  --color-u-success-700: #0b7a86;
+  --color-u-success-800: #08606a;
+  --color-u-success-900: #06464d;
+  --color-u-success-950: #042c30;
+
+  /* INFO */
+  --color-u-info-50: #f7f7fb;
+  --color-u-info-100: #d6d9ea;
+  --color-u-info-200: #b6bad9;
+  --color-u-info-300: #969cc8;
+  --color-u-info-400: #767db8;
+  --color-u-info-500: #565fa7;
+  --color-u-info-600: #49518e;
+  --color-u-info-700: #3c4375;
+  --color-u-info-800: #2f345c;
+  --color-u-info-900: #222643;
+  --color-u-info-950: #16182a;
+
+  /* WARNING */
+  --color-u-warning-50: #fffbf5;
+  --color-u-warning-100: #feeecf;
+  --color-u-warning-200: #fde0a9;
+  --color-u-warning-300: #fcd282;
+  --color-u-warning-400: #fbc55c;
+  --color-u-warning-500: #fab736;
+  --color-u-warning-600: #d59c2e;
+  --color-u-warning-700: #af8026;
+  --color-u-warning-800: #8a651e;
+  --color-u-warning-900: #644916;
+  --color-u-warning-950: #3f2e0e;
+
+  /* DANGER */
+  --color-u-danger-50: #fbf5f7;
+  --color-u-danger-100: #eecdda;
+  --color-u-danger-200: #e0a6bc;
+  --color-u-danger-300: #d27e9e;
+  --color-u-danger-400: #c55781;
+  --color-u-danger-500: #b72f63;
+  --color-u-danger-600: #9c2854;
+  --color-u-danger-700: #802145;
+  --color-u-danger-800: #651a36;
+  --color-u-danger-900: #491328;
+  --color-u-danger-950: #2e0c19;
+
+  /* LIGHT */
+  --color-u-light-50: #fafcfe;
+  --color-u-light-100: #e8f0fc;
+  --color-u-light-200: #d7e5fa;
+  --color-u-light-300: #c5d9f8;
+  --color-u-light-400: #b3cef5;
+  --color-u-light-500: #a1c2f3;
+  --color-u-light-600: #89a5cf;
+  --color-u-light-700: #7188aa;
+  --color-u-light-800: #596b86;
+  --color-u-light-900: #404e61;
+  --color-u-light-950: #28313d;
+
+  /* DARK */
+  --color-u-dark-50: #f3f5f6;
+  --color-u-dark-100: #c4ced5;
+  --color-u-dark-200: #95a7b4;
+  --color-u-dark-300: #668193;
+  --color-u-dark-400: #375a72;
+  --color-u-dark-500: #083351;
+  --color-u-dark-600: #072b45;
+  --color-u-dark-700: #062439;
+  --color-u-dark-800: #041c2d;
+  --color-u-dark-900: #031420;
+  --color-u-dark-950: #020d14;
+}
